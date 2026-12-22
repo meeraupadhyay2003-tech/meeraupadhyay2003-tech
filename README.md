@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hey, I'm Meera 👋
 
-<!--
-**meeraupadhyay2003-tech/meeraupadhyay2003-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI Engineer | LLMs | RAG | Agentic AI
 
-Here are some ideas to get you started:
+I'm an AI Engineer passionate about building practical AI applications using Large Language Models, Retrieval-Augmented Generation, and Agentic AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring how AI systems work under the hood and turning concepts into working applications.
+
+### 🛠️ Tech Stack
+
+**Languages:** Python, SQL
+
+**AI/ML:** Machine Learning, LLMs, RAG, Embeddings, Prompt Engineering
+
+**Frameworks & Tools:** LangChain, LangGraph, Streamlit
+
+**Vector Databases:** ChromaDB
+
+**Development Tools:** Git, GitHub, VS Code, Ollama
+
+### 🚀 Featured Projects
+
+**[LocalRAG](YOUR_LOCALRAG_REPOSITORY_LINK)**
+
+A locally hosted Retrieval-Augmented Generation application that lets users upload PDF documents and ask context-aware questions using local LLMs.
+
+- Built with Python, Streamlit, Ollama and ChromaDB.
+- Implements document ingestion, chunking, embeddings, semantic retrieval and answer generation.
+- Includes source attribution and SQLite-based query logging.
+
+### 📚 Currently Exploring
+
+- Agentic AI and tool calling
+- LangGraph and multi-step AI workflows
+- Advanced RAG techniques and evaluation
+- LLM deployment and AI system design
+
+### 🤝 Let's Connect
+
+I'm always interested in connecting with people working in AI, Machine Learning and emerging technologies.
+
