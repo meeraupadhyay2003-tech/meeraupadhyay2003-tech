@@ -12,7 +12,7 @@ I enjoy exploring how AI systems work under the hood and turning concepts into w
 
 **AI/ML:** Machine Learning, LLMs, RAG, Embeddings, Prompt Engineering
 
-**Frameworks & Tools:** LangChain, LangGraph, Streamlit
+**Frameworks & Tools:** LangChain, LangGraph, Streamlit, Django
 
 **Vector Databases:** ChromaDB
 
