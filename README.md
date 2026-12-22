@@ -20,7 +20,7 @@ I enjoy exploring how AI systems work under the hood and turning concepts into w
 
 ### 🚀 Featured Projects
 
-**[LocalRAG](YOUR_LOCALRAG_REPOSITORY_LINK)**
+**[LocalRAG](https://github.com/meeraupadhyay2003-tech/LocalRAG.git)**
 
 A locally hosted Retrieval-Augmented Generation application that lets users upload PDF documents and ask context-aware questions using local LLMs.
 
